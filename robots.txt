@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dooyijae.com/sitemap.xml

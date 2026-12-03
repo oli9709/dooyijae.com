@@ -11,10 +11,22 @@
   <link rel="canonical" href="https://dooyijae.com/">
 
   <meta property="og:type" content="restaurant">
+  <meta property="og:url" content="https://dooyijae.com/">
   <meta property="og:title" content="Dooyijae (두이재) — Hanok Tea House in Busan">
   <meta property="og:description" content="A traditional Hanok café in Busan. Puerh cha, omija, seasonal flower teas, handcrafted dasik, and curated tea omakase in a heritage house.">
-  <meta property="og:image" content="images/menu/tea-omakase.webp">
+  <meta property="og:image" content="https://dooyijae.com/images/menu/tea-omakase.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Dooyijae">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dooyijae (두이재) — Hanok Tea House in Busan">
+  <meta name="twitter:description" content="A traditional Hanok café in Busan. Puerh cha, omija, seasonal flower teas, handcrafted dasik, and curated tea omakase in a heritage house.">
+  <meta name="twitter:image" content="https://dooyijae.com/images/menu/tea-omakase.webp">
+
+  <!-- Umami Analytics (ID set via UMAMI_WEBSITE_ID env var in Netlify) -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="UMAMI_WEBSITE_ID"></script>
 
   <script type="application/ld+json">
   {
@@ -24,7 +36,7 @@
     "alternateName": ["두이재", "Dooyijae"],
     "description": "A traditional Hanok café in Busan, South Korea, serving authentic Korean teas, puerh cha, omija, seasonal flower teas, dasik sets, and reservation-based tea omakase courses.",
     "url": "https://dooyijae.com/",
-    "menu": "/menu.html",
+    "menu": "https://dooyijae.com/menu.html",
     "servesCuisine": ["Korean", "Tea House"],
     "priceRange": "₩₩",
     "hasMap": "https://www.google.com/maps/place/Dooyijae/data=!3m1!4b1!4m4!3m3!1s0x356885004fd862e3:0x4e45963d5af0a88e!16s%2Fg%2F11zwq8jkjw",
@@ -1194,28 +1206,33 @@ h2.sec-title{
         <a class="vbtn"
           style="background:#03C75A;color:#fff;box-shadow:0 3px 12px rgba(3,199,90,.3)"
           href="https://m.place.naver.com/restaurant/1694960967/booking?entry=ple"
-          target="_blank" rel="noopener noreferrer">
+          target="_blank" rel="noopener noreferrer"
+          data-umami-event="click-naver-reservation">
           🟢 Naver Reservation · 네이버 예약
         </a>
         <a class="vbtn"
           style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;box-shadow:0 3px 12px rgba(220,39,67,.25)"
           href="https://www.instagram.com/dooyijae?fqnt=MTVtbndyaWgyMjJ1bw=="
-          target="_blank" rel="noopener noreferrer">
+          target="_blank" rel="noopener noreferrer"
+          data-umami-event="click-instagram">
           📷 DM us on Instagram · @dooyijae
         </a>
         <a class="vbtn vbtn-maps"
           href="https://www.google.com/maps/place/Dooyijae/data=!3m1!4b1!4m4!3m3!1s0x356885004fd862e3:0x4e45963d5af0a88e!16s%2Fg%2F11zwq8jkjw!20s8Q7F85HF%2BW88?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
-          target="_blank" rel="noopener noreferrer">
+          target="_blank" rel="noopener noreferrer"
+          data-umami-event="click-google-maps">
           📍 Get Directions on Google Maps
         </a>
         <a class="vbtn vbtn-rev"
           href="https://g.page/r/CY6o8Fo9lkVOEBE/review"
-          target="_blank" rel="noopener noreferrer">
+          target="_blank" rel="noopener noreferrer"
+          data-umami-event="click-google-review">
           ⭐ Leave a Google Review
         </a>
         <a class="vbtn vbtn-menu"
           href="/menu.html"
-          target="_blank" rel="noopener noreferrer">
+          target="_blank" rel="noopener noreferrer"
+          data-umami-event="open-digital-menu">
           🍵 Explore Digital Menu
         </a>
       </div>
@@ -1319,10 +1336,10 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
 <!-- ══ MOBILE STICKY BOOKING BAR ══ -->
 <div class="mob-book-bar" aria-label="Reserve a table">
   <div class="mob-book-bar-inner">
-    <a class="bar-naver" href="https://m.place.naver.com/restaurant/1694960967/booking?entry=ple" target="_blank" rel="noopener">
+    <a class="bar-naver" href="https://m.place.naver.com/restaurant/1694960967/booking?entry=ple" target="_blank" rel="noopener" data-umami-event="click-naver-reservation">
       <span class="mob-book-bar-icon">🟢</span> Naver 예약
     </a>
-    <a class="bar-insta" href="https://www.instagram.com/dooyijae?fqnt=MTVtbndyaWgyMjJ1bw==" target="_blank" rel="noopener">
+    <a class="bar-insta" href="https://www.instagram.com/dooyijae?fqnt=MTVtbndyaWgyMjJ1bw==" target="_blank" rel="noopener" data-umami-event="click-instagram">
       <span class="mob-book-bar-icon">📷</span> Instagram DM
     </a>
   </div>
