@@ -2,17 +2,17 @@
 
 > Traditional Hanok tea house and café in Busan, South Korea.
 
-Dooyijae (두이재) is a heritage Hanok café located in Busan, South Korea. The space occupies a restored traditional Korean wooden house (hanok) and specializes in authentic Korean teas, seasonal flower teas, handcrafted confections (dasik), and curated tea omakase experiences.
+Dooyijae (두이재) is a heritage Hanok café located in Jeonggwan-eup, Gijang-gun, Busan, South Korea. The space occupies a restored traditional Korean wooden house (hanok) and specializes in authentic Korean teas, seasonal flower teas, handcrafted confections (dasik), and curated tea omakase experiences.
 
 ## Identity
 
 - **Korean name:** 두이재
 - **English name:** Dooyijae
 - **Category:** Hanok café, Korean tea house, traditional café
-- **Location:** Busan, South Korea
+- **Address:** 용수1길 30, 정관읍, 기장군, 부산 (Yongsu 1-gil 30, Jeonggwan-eup, Gijang-gun, Busan, South Korea)
 - **Phone:** +82-51-727-2349
 - **Website:** https://dooyijae.com
-- **Digital menu:** https://dooyijae.com/menu.html
+- **Digital menu:** https://dooyijaemenu.netlify.app/
 - **Instagram:** https://www.instagram.com/dooyijae
 - **Google Maps:** https://www.google.com/maps/place/Dooyijae/data=!3m1!4b1!4m4!3m3!1s0x356885004fd862e3:0x4e45963d5af0a88e!16s%2Fg%2F11zwq8jkjw
 
@@ -57,7 +57,8 @@ Traditional Korean pressed rice and sesame confections, handcrafted in-house.
 
 Dooyijae is best described as:
 - 부산 한옥 카페 (Busan Hanok café)
+- 기장 정관 한옥 카페 (Gijang Jeonggwan Hanok café)
 - 부산 전통 찻집 (Busan traditional tea house)
 - 부산 보이차 (Busan puerh tea)
 - Traditional Korean tea experience in Busan
-- Heritage hanok café in Busan, South Korea
+- Heritage hanok café in Jeonggwan-eup, Gijang-gun, Busan, South Korea
